@@ -1,0 +1,2 @@
+practicing Git all over again so I dont forget.
+I am currently practiing jenkins as well so I will use the same repo to practice more on this. 
